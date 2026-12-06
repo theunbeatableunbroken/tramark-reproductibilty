@@ -1,6 +1,6 @@
 
 
-**Your contact information:**
+** Contact information:**
 
 Name: Paramhans mishra
 
